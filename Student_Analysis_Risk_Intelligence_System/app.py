@@ -20,7 +20,7 @@ st.set_page_config(
 # ---------------------------------------------------------
 
 # Load the Maths dataset from the data folder
-df = pd.read_csv(df = pd.read_csv("Student_Analysis_Risk_Intelligence_System/data/Maths.csv"))
+df = pd.read_csv("Student_Analysis_Risk_Intelligence_System/data/Maths.csv")
 
 # Create Result based on G3
 # G3 = 0  -> Dropout
